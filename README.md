@@ -25,3 +25,4 @@ This project detects and prevents duplicate student records using a cloud databa
 
 ## Project By
 CodeAlpha Cloud Computing Internship
+
